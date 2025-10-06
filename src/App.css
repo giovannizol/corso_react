@@ -1,0 +1,26 @@
+.remove-btn, .done-btn {
+    border: none;
+    font-size: 1rem;
+    padding: 0.2rem;
+    margin: 4px
+    
+}
+
+
+.remove-btn {
+    background-color: darkgoldenrod;
+}
+
+.done-btn {
+    background-color: darkseagreen;
+}
+
+
+
+.todo {
+    color: aliceblue;
+}
+
+.done {
+    text-decoration: line-through;
+}

@@ -1,0 +1,20 @@
+#root {
+  background-color: blueviolet;
+}
+
+
+.pippo {
+  color: antiquewhite;
+  background-color:coral;
+  font-weight: bold;
+}
+
+.pluto {
+  color: rgb(35, 13, 26);
+  background-color: azure;
+  font-weight: bold;
+}
+
+.ciccio {
+  background-color: chartreuse;
+}
